@@ -8,5 +8,5 @@ services:
       - "8080:8080"
     environment:
       # Personal Access Token for GitHub API
-      GITHUB_PAT: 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
+      GITHUB_PAT: PAT
     restart: unless-stopped
