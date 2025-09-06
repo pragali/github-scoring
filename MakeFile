@@ -1,0 +1,22 @@
+APP_NAME=github-score-app
+
+# Build the JAR and Docker image
+build:
+	mvn clean package -DskipTests
+	docker build -t $(APP_NAME) .
+
+# Run with docker-compose (rebuild image if needed)
+run:
+	docker compose up --build
+
+# Stop containers
+stop:
+	docker compose down
+
+# Tail logs
+logs:
+	docker compose logs -f
+
+# Clean local images and containers
+clean:
+	docker compose down --rmi all --volumes --remove-orphans

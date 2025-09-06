@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+app:
+  user-agent: github-score-app/1.0 (+contact@example.com)
+
+github:
+  api:
+    base-url: http://localhost:8089
+    version: 2022-11-28
+    token: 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
